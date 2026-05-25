@@ -2,7 +2,7 @@
   <img src="hachiware.png" width="100%" alt="Hachiware Banner">
 
   <h1>Hi, I'm Athena</h1>
-  <p><i>A Computer Science student currently sketching out digital art and whipping up fun game development projects! ☕✨</i></p>
+  <p><i>A Computer Science student currently writing code, drawing sprites, and crying over game logic </i></p>
 </div>
 
 ---

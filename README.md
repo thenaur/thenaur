@@ -1,7 +1,6 @@
 <div align="center">
   <img src="hachiware.png" width="100%" alt="Hachiware Banner">
-</div>
-  
+
   <h1>Hi, I'm Athena</h1>
   <p><i>A Computer Science student currently sketching out digital art and whipping up fun game development projects! ☕✨</i></p>
 </div>
@@ -13,7 +12,7 @@
 <table width="100%">
   <tr>
     <td width="55%" valign="middle">
-      <p><b>🫧 Interested in:</b> Game Development, UX/UI 👾</p>
+      <p><b>🫧 Interested in:</b> Game Development, UI/UX </p>
       <p><b>🐇 Current Project:</b> Brewing up <a href="https://github.com/Susany787/CapyBrew-FINAL" target="_blank"><b>Capybrew</b></a>, a capybara-themed memory game!</p>
       <p><b>🍡 Side Quests:</b> Reading, Gaming, Digital Art, & Asset Design </p>
       <p><b>🩷 Favorite Games:</b> 

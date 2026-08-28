@@ -14,7 +14,7 @@
     <td width="55%" valign="middle">
       <p><b>🫧 Interested in:</b> Game Development, ML, Cybersec </p>
       <p><b>🐇 Current Project:</b> Brewing up <a href="https://github.com/Susany787/CapyBrew-FINAL" target="_blank"><b>Capybrew</b></a>, a capybara-themed memory game!</p>
-      <p><b>🍡 Side Quests:</b> Reading, Gaming, Digital Art, & Asset Design </p>
+      <p><b>🍡 Side Quests:</b> Reading, Gaming, Digital Art, Asset Design, kung saakin ang mundo ikaw lang ang hahanapin </p>
       <p><b>🩷 Favorite Games:</b> 
         <a href="https://store.steampowered.com/app/1574820/Until_Then/" target="_blank">Until Then</a>, 
         <a href="https://store.steampowered.com/app/413150/Stardew_Valley/" target="_blank">Stardew Valley</a>, 

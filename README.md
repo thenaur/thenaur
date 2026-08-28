@@ -20,14 +20,13 @@
         <a href="https://store.steampowered.com/app/413150/Stardew_Valley/" target="_blank">Stardew Valley</a>, 
         <a href="https://store.steampowered.com/app/1113000/Persona_4_Golden/" target="_blank">Persona 4 Golden</a>
       </p>
-    </td>
-    <td width="45%" align="center" valign="middle">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=thenaur&background=0d1117&ring=ffb3ba&fire=baffc9&text=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffb3ba&dates=ffffff&hide_border=true" width="100%" alt="Athena's Git Streak" />
-      <br><br>
-      <img src="https://visitor-badge.laobi.icu/badge?page_id=thenaur.visitor_badge&left_color=%23ffb3ba&right_color=%23baffc9" alt="Visitor Count">
-    </td>
+
   </tr>
 </table>
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=thenaur.visitor_badge&left_color=%23ffb3ba&right_color=%23baffc9" alt="Visitor Count">
+</div>
 
 ---
 

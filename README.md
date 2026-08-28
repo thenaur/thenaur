@@ -2,7 +2,7 @@
   <img src="hachiware.png" width="100%" alt="Hachiware Banner">
 
   <h1>Hi, I'm Athena</h1>
-  <p><i>A Computer Science student na nakikinig sa WEEZER at mahilig sa matcha at tambay sa fullybooked (Aspiring GameDev) </i></p>
+  <p><i>A Computer Science student na nakikinig sa WEEZER, mahilig sa matcha, at tambay sa fullybooked (Aspiring GameDev) </i></p>
 </div>
 
 ---

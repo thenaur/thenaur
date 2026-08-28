@@ -18,8 +18,9 @@
       <p><b>🩷 Favorite Games:</b> 
         <a href="https://store.steampowered.com/app/1574820/Until_Then/" target="_blank">Until Then</a>, 
         <a href="https://store.steampowered.com/app/413150/Stardew_Valley/" target="_blank">Stardew Valley</a>, 
-        <a href="https://store.steampowered.com/app/1113000/Persona_4_Golden/" target="_blank">Persona 4 Golden</a>
-        <a href="https://store.steampowered.com/app/2142790/Fields_of_Mistria/" target="_blank">Fields of Mistria</a>
+        <a href="https://store.steampowered.com/app/1113000/Persona_4_Golden/" target="_blank">Persona 4 Golden</a>,
+        <a href="https://store.steampowered.com/app/2142790/Fields_of_Mistria/" target="_blank">Fields of Mistria</a>,
+        <a href="https://store.steampowered.com/app/319630/Life_is_Strange__Episode_1/" target="_blank">Life is Strange</a>
       </p>
 
   </tr>
